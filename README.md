@@ -94,3 +94,4 @@
 * Нейросетевые покои: нейросети, ChatGPT, Midjourney	https://t.me/neural_houses
 * Нейросеть | Боты 🤖	https://t.me/chatgpt_main
 * Нейронная Сеть	https://t.me/progblogjob
+* Коп AI | нейросети и ИИ	https://t.me/kop_ai
